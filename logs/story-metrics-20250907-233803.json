@@ -1,0 +1,13 @@
+{
+  "completion_rate": 0.0,
+  "consistency": 0.0,
+  "diversity_index": 0.0,
+  "avg_confidence": 0.0,
+  "redundancy": 0.0,
+  "totals": {
+    "events": 0,
+    "unique_keys": 0,
+    "open_questions": 0,
+    "completions": 0
+  }
+}
